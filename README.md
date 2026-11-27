@@ -1,8 +1,8 @@
 # 📊 Data Analytics Portfolio — [Tu Nombre y Apellido]
 
 [![Portfolio Live](https://img.shields.io/badge/Portfolio-Ver_en_Vivo-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://tu-usuario.github.io/tu-repositorio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-usuario)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositorios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tu-usuario)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandrovallende/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositorios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlejAllende)
 
 > **"Transformando datos crudos en decisiones de negocio accionables."**
 
