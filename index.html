@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Alejandro Allende, Data Analyst: casos de estudio en Python, SQL, Power BI y Streamlit orientados a decisiones de negocio.">
+  <meta name="theme-color" content="#F8FAFC">
+  <title>Alejandro Allende | Data Analyst</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <!-- Aplica el tema guardado antes del primer render para evitar parpadeo. -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) { /* almacenamiento no disponible */ }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#inicio" aria-label="Alejandro Allende — inicio">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span class="brand-name">Alejandro Allende</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#stack">Stack Técnico</a>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Activar modo oscuro">
+        <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+        <span class="theme-toggle__label">Oscuro</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================= HERO ============================= -->
+    <section class="section hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">01 — Data Analyst · Business Intelligence</p>
+          <h1 id="hero-title">Data Analyst <span class="hero-divider">|</span> Transformando datos crudos en decisiones de negocio</h1>
+          <p class="hero-lead">
+            Combino <strong>Python, SQL, Power BI y Streamlit</strong> con visión comercial y operativa
+            para convertir datos en decisiones claras, medibles y accionables.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#proyectos">Ver Proyectos <span aria-hidden="true">↓</span></a>
+            <!-- TODO: reemplaza los tres enlaces siguientes por tus perfiles reales. -->
+            <a class="btn btn--ghost" href="./assets/CV_Alejandro_Allende.pdf" download>Descargar CV</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/alejandrovallende/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn--ghost" href="https://github.com/AlejAllende" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div><dt>Enfoque</dt><dd>Negocio + tecnología</dd></div>
+            <div><dt>Experiencia</dt><dd>3 años Full Stack</dd></div>
+            <div><dt>Formación</dt><dd>Programación · UTN</dd></div>
+          </dl>
+        </div>
+
+        <aside class="hero-card" aria-label="Lectura ejecutiva del perfil">
+          <p class="eyebrow">Lectura ejecutiva · 30 segundos</p>
+          <ul class="exec-list">
+            <li><strong>Qué resuelvo</strong><span>Métricas confiables y tableros que explican qué pasa en el negocio.</span></li>
+            <li><strong>Cómo lo hago</strong><span>ETL en Python y SQL, análisis de cohortes y visualización en Streamlit / Power BI.</span></li>
+            <li><strong>Qué aporto</strong><span>Desarrollo Full Stack + experiencia real en operación comercial y atención al cliente.</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================= PROYECTOS ============================= -->
+    <section class="section" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="container">
+        <p class="eyebrow">02 — Casos de estudio</p>
+        <h2 class="section-title" id="proyectos-title">Proyectos que explican decisiones, no solo dashboards</h2>
+        <p class="section-lead">Cada caso sigue la misma estructura: problema de negocio, método, impacto y recomendación.</p>
+
+        <div class="filter-bar">
+          <div class="filter-buttons" role="group" aria-label="Filtrar proyectos por tecnología">
+            <button type="button" data-filter="all" aria-pressed="true">Todos</button>
+            <button type="button" data-filter="python" aria-pressed="false">Python &amp; Pandas</button>
+            <button type="button" data-filter="sql" aria-pressed="false">SQL</button>
+            <button type="button" data-filter="bi" aria-pressed="false">Power BI / Streamlit</button>
+          </div>
+          <p class="filter-status" id="filter-status" role="status" aria-live="polite">Mostrando 3 casos</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- CASO 01 -->
+          <article class="project-card" data-tags="python bi">
+            <figure class="project-visual">
+              <img src="./assets/img/churn-wireframe.svg" alt="Esquema de dashboard de retención de clientes; reemplazar por una captura real" width="1200" height="675" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <p class="project-index">CASO 01 · SaaS / Retención</p>
+              <h3>SaaS Customer Churn &amp; Retention Analytics</h3>
+              <p class="project-problem"><strong>Problema:</strong> Identificar patrones de cancelación y calcular métricas de retención de clientes.</p>
+
+              <dl class="impact">
+                <div>
+                  <dt>Impacto</dt>
+                  <dd>Segmentación de cohortes y detección de factores críticos de abandono.</dd>
+                </div>
+                <div>
+                  <dt>KPI destacado</dt>
+                  <dd><span class="metric-pending">—</span> retención a 90 días vs. baseline <span class="muted">(pendiente de cargar)</span></dd>
+                </div>
+              </dl>
+
+              <ul class="tags" aria-label="Tecnologías del caso">
+                <li>Python</li><li>Pandas</li><li>Plotly</li><li>Streamlit</li>
+              </ul>
+
+              <div class="project-actions">
+                <!-- TODO: reemplaza por la URL real de tu app en Streamlit. -->
+                <a class="btn btn--small btn--primary" href="https://tu-usuario.streamlit.app/churn" target="_blank" rel="noopener noreferrer">Demo en Vivo</a>
+                <!-- TODO: reemplaza por la URL real de tu repositorio. -->
+                <a class="btn btn--small btn--ghost" href="https://github.com/tu-usuario/churn-analytics" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                <button class="btn btn--small btn--link" type="button" data-modal-open="case-churn">Ver Caso Completo <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASO 02 -->
+          <article class="project-card" data-tags="python sql bi">
+            <figure class="project-visual">
+              <img src="./assets/img/sales-wireframe.svg" alt="Esquema de dashboard comercial de ventas; reemplazar por una captura real" width="1200" height="675" loading="lazy">
+            </figure>
+            <div class="project-body">
+              <p class="project-index">CASO 02 · E-Commerce / Comercial</p>
+              <h3>E-Commerce Sales &amp; Commercial Analytics Pipeline</h3>
+              <p class="project-problem"><strong>Problema:</strong> Limpieza de datos transaccionales, análisis de rentabilidad y comportamiento de compra.</p>
+
+              <dl class="impact">
+                <div>
+                  <dt>Impacto</dt>
+                  <dd>Automatización del flujo ETL y consultas SQL avanzadas con CTEs y Window Functions.</dd>
+                </div>
+                <div>
+                  <dt>KPI destacado</dt>
+                  <dd><span class="metric-pending">—</span> margen por canal vs. periodo anterior <span class="muted">(pendiente de cargar)</span></dd>
+                </div>
+              </dl>
+
+              <ul class="tags" aria-label="Tecnologías del caso">
+                <li>SQL</li><li>Python</li><li>Pandas</li><li>Streamlit</li>
+              </ul>
+
+              <div class="project-actions">
+                <!-- TODO: reemplaza por la URL real de tu app en Streamlit. -->
+                <a class="btn btn--small btn--primary" href="https://tu-usuario.streamlit.app/sales-analytics" target="_blank" rel="noopener noreferrer">Demo en Vivo</a>
+                <!-- TODO: reemplaza por la URL real de tu repositorio. -->
+                <a class="btn btn--small btn--ghost" href="https://github.com/tu-usuario/sales-analytics" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+                <button class="btn btn--small btn--link" type="button" data-modal-open="case-sales">Ver Caso Completo <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASO 03: PLACEHOLDER ESTRUCTURADO -->
+          <article class="project-card" data-tags="bi">
+            <div class="project-visual project-visual--empty">
+              <span class="mono">PRÓXIMO CASO · Power BI / Excel Ejecutivo</span>
+            </div>
+            <div class="project-body">
+              <p class="project-index">CASO 03 · Tablero comercial</p>
+              <h3>Control Comercial &amp; Márgenes Operativos <span class="muted">(en preparación)</span></h3>
+              <p class="project-problem"><strong>Problema:</strong> Tablero de control comercial y seguimiento de márgenes operativos.</p>
+
+              <dl class="impact">
+                <div>
+                  <dt>Impacto</dt>
+                  <dd>Estructura definida: modelled de datos, DAX y vistas ejecutivas por canal y periodo.</dd>
+                </div>
+                <div>
+                  <dt>KPI destacado</dt>
+                  <dd><span class="metric-pending">—</span> margen operativo por canal <span class="muted">(sin datos cargados)</span></dd>
+                </div>
+              </dl>
+
+              <ul class="tags" aria-label="Tecnologías previstas">
+                <li>Power BI</li><li>DAX</li><li>Excel Avanzado</li>
+              </ul>
+
+              <div class="project-actions">
+                <button class="btn btn--small btn--link" type="button" data-modal-open="case-powerbi">Ver Caso Completo <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= STACK ============================= -->
+    <section class="section section--alt" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <p class="eyebrow">03 — Stack técnico</p>
+        <h2 class="section-title" id="stack-title">Herramientas organizadas por etapa del flujo de datos</h2>
+        <p class="section-lead">Sin porcentajes de experiencia: lo que importa es qué hago en cada etapa.</p>
+
+        <div class="stack-grid">
+          <article class="stack-group">
+            <h3>Extracción y manipulación</h3>
+            <ul>
+              <li><strong>SQL</strong><span>CTEs, Window Functions, Joins, agregaciones y control de calidad de datos.</span></li>
+              <li><strong>Python</strong><span>Pandas y NumPy para limpieza, normalización y transformaciones reproducibles.</span></li>
+            </ul>
+          </article>
+          <article class="stack-group">
+            <h3>Visualización y BI</h3>
+            <ul>
+              <li><strong>Power BI</strong><span>Modelado de datos, medidas DAX y tableros de lectura ejecutiva.</span></li>
+              <li><strong>Plotly</strong><span>Gráficos interactivos con template claro y escalas honestas.</span></li>
+              <li><strong>Streamlit</strong><span>Apps de análisis exploratorio y entrega de resultados al negocio.</span></li>
+              <li><strong>Excel Avanzado</strong><span>Tablas dinámicas, fórmulas y apoyo a reporting operativo.</span></li>
+            </ul>
+          </article>
+          <article class="stack-group">
+            <h3>Desarrollo y control de versiones</h3>
+            <ul>
+              <li><strong>Git &amp; GitHub</strong><span>Historial, ramas y publicación de proyectos y documentación.</span></li>
+              <li><strong>Automatización</strong><span>Scripts de ETL y flujos repetibles para reducir trabajo manual.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= SOBRE MÍ ============================= -->
+    <section class="section" id="sobre-mi" aria-labelledby="sobre-mi-title">
+      <div class="container">
+        <p class="eyebrow">04 — Perfil híbrido</p>
+        <h2 class="section-title" id="sobre-mi-title">Entiendo la base de datos y la necesidad real del negocio</h2>
+        <p class="section-lead">Mi ventaja no es solo técnica: vengo de desarrollo y de operación comercial.</p>
+
+        <div class="about-grid">
+          <article class="about-item">
+            <span class="about-number">01</span>
+            <h3>Formación</h3>
+            <p>Programación en <strong>UTN</strong>: base sólida en lógica, datos y desarrollo de software.</p>
+          </article>
+          <article class="about-item">
+            <span class="about-number">02</span>
+            <h3>Experiencia técnica</h3>
+            <p><strong>3 años en desarrollo Full Stack</strong>, trabajando con datos, interfaces y despliegue de aplicaciones.</p>
+          </article>
+          <article class="about-item">
+            <span class="about-number">03</span>
+            <h3>Visión comercial</h3>
+            <p>Experiencia real en <strong>operación comercial y atención al cliente</strong>: sé qué pregunta hacer antes de abrir una consulta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="site-footer" id="contacto">
+    <div class="container footer-grid">
+      <div>
+        <p class="eyebrow">05 — Contacto</p>
+        <h2>Hablemos de datos y decisiones</h2>
+        <p class="footer-copy">Si buscas un perfil que conecte análisis con impacto operativo, escribime.</p>
+      </div>
+      <div class="footer-actions">
+        <!-- TODO: reemplaza por tu email real (también está en data-email del botón). -->
+        <p class="footer-email mono" id="contact-email">alejandro.v.allende@gmail.com</p>
+        <button class="btn btn--primary" type="button" id="copy-email" data-email="tu.email@ejemplo.com">Copiar email</button>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/alejandrovallende/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/AlejAllende" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Alejandro Allende · Data Analyst</p>
+      <p>Construido con HTML, CSS y JavaScript vanilla.</p>
+    </div>
+  </footer>
+
+  <!-- ============================= MODALES ============================= -->
+  <dialog class="case-dialog" id="case-churn" aria-labelledby="case-churn-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" data-modal-close aria-label="Cerrar caso">×</button>
+      <p class="eyebrow">Caso 01 · Detalle</p>
+      <h2 id="case-churn-title">SaaS Customer Churn &amp; Retention Analytics</h2>
+      <p class="dialog-note">Plantilla de caso: reemplaza el símbolo <span class="mono">—</span> por tus resultados medidos antes de publicar.</p>
+      <ol class="case-flow">
+        <li>
+          <h3>Contexto</h3>
+          <p>Servicio SaaS con cancelaciones recurrentes y métricas de retención dispersas. Objetivo: unificar la definición de churn y priorizar segmentos de intervención.</p>
+        </li>
+        <li>
+          <h3>Metodología / ETL</h3>
+          <p>Limpieza de nulos y duplicados, normalización de fechas y planes, construcción de <span class="mono">tenure</span> y cargos, y segmentación por cohortes de alta. Análisis exploratorio y baseline de clasificación en Python / Pandas.</p>
+        </li>
+        <li>
+          <h3>Hallazgos clave</h3>
+          <p>Salida prevista: curva de retención por cohorte, ranking de variables asociadas al abandono y lista de cuentas en riesgo. Valores definitivos: <span class="mono">—</span>.</p>
+        </li>
+        <li>
+          <h3>Recomendación de negocio</h3>
+          <p>Priorizar acciones sobre los segmentos de mayor riesgo y medir el efecto con un test controlado. Definir una única métrica de retención a 90 días como KPI de seguimiento.</p>
+        </li>
+      </ol>
+    </div>
+  </dialog>
+
+  <dialog class="case-dialog" id="case-sales" aria-labelledby="case-sales-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" data-modal-close aria-label="Cerrar caso">×</button>
+      <p class="eyebrow">Caso 02 · Detalle</p>
+      <h2 id="case-sales-title">E-Commerce Sales &amp; Commercial Analytics Pipeline</h2>
+      <p class="dialog-note">Plantilla de caso: reemplaza el símbolo <span class="mono">—</span> por tus resultados medidos antes de publicar.</p>
+      <ol class="case-flow">
+        <li>
+          <h3>Contexto</h3>
+          <p>Transacciones de e-commerce con calidad irregular y reporting comercial manual. Objetivo: automatizar la preparación de datos y explicar rentabilidad y comportamiento de compra.</p>
+        </li>
+        <li>
+          <h3>Metodología / ETL</h3>
+          <p>Limpieza de transacciones en Pandas, validación de claves y montos, y capa SQL con CTEs y Window Functions para márgenes, ticket promedio y recurrencia. Entrega en app Streamlit.</p>
+        </li>
+        <li>
+          <h3>Hallazgos clave</h3>
+          <p>Salida prevista: ranking de categorías por margen, evolución por canal y segmentos de compradores. Valores definitivos: <span class="mono">—</span>.</p>
+        </li>
+        <li>
+          <h3>Recomendación de negocio</h3>
+          <p>Reasignar esfuerzo comercial hacia canales con mejor margen y revisar promociones que reducen rentabilidad. Programar el ETL para eliminar el reporte manual semanal.</p>
+        </li>
+      </ol>
+    </div>
+  </dialog>
+
+  <dialog class="case-dialog" id="case-powerbi" aria-labelledby="case-powerbi-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" data-modal-close aria-label="Cerrar caso">×</button>
+      <p class="eyebrow">Caso 03 · Estructura prevista</p>
+      <h2 id="case-powerbi-title">Control Comercial &amp; Márgenes Operativos</h2>
+      <p class="dialog-note">Caso en preparación: la estructura está definida, pero todavía no hay datos ni cifras cargadas.</p>
+      <ol class="case-flow">
+        <li>
+          <h3>Contexto</h3>
+          <p>Tablero de control comercial y seguimiento de márgenes operativos para una lectura ejecutiva rápida.</p>
+        </li>
+        <li>
+          <h3>Metodología / ETL</h3>
+          <p>Modelo de datos estrella, medidas DAX y vistas por canal, periodo y producto. Capa de Excel avanzado como apoyo al reporting operativo.</p>
+        </li>
+        <li>
+          <h3>Hallazgos clave</h3>
+          <p>Pendiente de cargar resultados reales: <span class="mono">—</span>.</p>
+        </li>
+        <li>
+          <h3>Recomendación de negocio</h3>
+          <p>Pendiente de definir una vez completado el análisis.</p>
+        </li>
+      </ol>
+    </div>
+  </dialog>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

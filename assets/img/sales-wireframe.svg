@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc">
+  <title id="title">Esquema de dashboard comercial de ventas</title>
+  <desc id="desc">Wireframe estructural sin datos reales: métricas pendientes, margen por canal y tabla de categorías.</desc>
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1200" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#E2E8F0"/>
+  <text x="48" y="40" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#0F172A">Ventas &amp; Rentabilidad</text>
+  <text x="1080" y="39" font-family="monospace" font-size="13" fill="#475569">ESQUEMA</text>
+
+  <g font-family="Inter, sans-serif">
+    <rect x="48" y="104" width="344" height="112" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="72" y="135" font-size="13" fill="#475569">Margen operativo</text>
+    <text x="72" y="184" font-size="38" font-weight="700" fill="#0F172A">—</text>
+    <text x="72" y="203" font-size="12" fill="#475569">vs. periodo anterior · sin dato</text>
+
+    <rect x="428" y="104" width="344" height="112" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="452" y="135" font-size="13" fill="#475569">Ticket promedio</text>
+    <text x="452" y="184" font-size="38" font-weight="700" fill="#0F172A">—</text>
+    <text x="452" y="203" font-size="12" fill="#475569">global · sin dato</text>
+
+    <rect x="808" y="104" width="344" height="112" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="832" y="135" font-size="13" fill="#475569">Compradores recurrentes</text>
+    <text x="832" y="184" font-size="38" font-weight="700" fill="#0F172A">—</text>
+    <text x="832" y="203" font-size="12" fill="#475569">definición · sin dato</text>
+  </g>
+
+  <rect x="48" y="246" width="560" height="360" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="72" y="282" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#0F172A">Margen por canal</text>
+  <line x1="72" y1="560" x2="584" y2="560" stroke="#E2E8F0"/>
+  <g fill="#E2E8F0">
+    <rect x="96" y="380" width="64" height="180" rx="4"/>
+    <rect x="208" y="420" width="64" height="140" rx="4"/>
+    <rect x="320" y="350" width="64" height="210" rx="4"/>
+    <rect x="432" y="450" width="64" height="110" rx="4"/>
+  </g>
+  <g font-family="monospace" font-size="11" fill="#475569" text-anchor="middle">
+    <text x="128" y="584">Canal 1</text>
+    <text x="240" y="584">Canal 2</text>
+    <text x="352" y="584">Canal 3</text>
+    <text x="464" y="584">Canal 4</text>
+  </g>
+  <text x="72" y="600" font-family="Inter, sans-serif" font-size="11" fill="#475569">Eje desde cero · valores pendientes de cargar</text>
+
+  <rect x="640" y="246" width="512" height="360" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="664" y="282" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#0F172A">Categorías</text>
+  <g font-family="Inter, sans-serif" font-size="13" fill="#475569">
+    <line x1="664" y1="306" x2="1128" y2="306" stroke="#E2E8F0"/>
+    <text x="664" y="340">Categoría A</text><text x="1060" y="340" font-family="monospace">—</text>
+    <line x1="664" y1="358" x2="1128" y2="358" stroke="#E2E8F0"/>
+    <text x="664" y="392">Categoría B</text><text x="1060" y="392" font-family="monospace">—</text>
+    <line x1="664" y1="410" x2="1128" y2="410" stroke="#E2E8F0"/>
+    <text x="664" y="444">Categoría C</text><text x="1060" y="444" font-family="monospace">—</text>
+    <line x1="664" y1="462" x2="1128" y2="462" stroke="#E2E8F0"/>
+    <text x="664" y="496">Categoría D</text><text x="1060" y="496" font-family="monospace">—</text>
+    <line x1="664" y1="514" x2="1128" y2="514" stroke="#E2E8F0"/>
+    <text x="664" y="570" font-size="11">Tabla estructural · sin datos cargados</text>
+  </g>
+</svg>
